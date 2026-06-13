@@ -1,4 +1,4 @@
-## Write a Python script that converts temperatures (celsius to fahrenheit)
+## Write a Python script that converts temperatures 
 
 kel = 273
 cel = float(input("Celcius : "))
